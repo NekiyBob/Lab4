@@ -1,3 +1,47 @@
 <resources>
-    <string name="app_name">Lab4</string>
+    <string name="app_name">My Kazan</string>
+    <string name="nav_categories">Places of Interest</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_about">About App</string>
+
+    <string name="cat_parks">Parks &amp; Gardens</string>
+    <string name="cat_museums">Museums &amp; Galleries</string>
+    <string name="cat_food">Where to Eat</string>
+
+    <string name="park_1_name">Black Lake Park</string>
+    <string name="park_1_desc">A historic park in the city center near the Kremlin and the university, famous for its atmosphere and walking paths.</string>
+    <string name="park_2_name">Millennium Park</string>
+    <string name="park_2_desc">A modern park created for Kazan’s 1000th anniversary, known for its decorative gates and the large kazan-shaped fountain.</string>
+    <string name="park_3_name">Gorky Central Park</string>
+    <string name="park_3_desc">One of the city’s most popular green spaces, great for walking, cycling, and relaxing on wide lawns.</string>
+    <string name="park_4_name">Victory Park</string>
+    <string name="park_4_desc">A large memorial park dedicated to the Great Patriotic War, with alleys, military exhibits, and spacious recreation areas.</string>
+
+    <string name="mus_1_name">Kazan Kremlin</string>
+    <string name="mus_1_desc">The main historic complex of Kazan, where the city’s thousand-year history began, with museums and famous architectural landmarks inside the fortress walls.</string>
+    <string name="mus_2_name">National Museum of the Republic of Tatarstan</string>
+    <string name="mus_2_desc">The oldest museum in the republic, presenting the history, culture, and heritage of Tatarstan and the Volga region.</string>
+    <string name="mus_3_name">State Museum of Fine Arts of the Republic of Tatarstan</string>
+    <string name="mus_3_desc">One of Kazan’s main art museums, featuring rich collections of Russian, Tatar, European, and ancient art.</string>
+    <string name="mus_4_name">Hermitage-Kazan Exhibition Centre</string>
+    <string name="mus_4_desc">A major exhibition space in the Kazan Kremlin and the first State Hermitage representation in Russia outside Saint Petersburg.</string>
+
+    <string name="food_1_name">Tugan Avylym</string>
+    <string name="food_1_desc">A well-known restaurant and cultural complex styled as a traditional Tatar village, serving national cuisine in an атмосферic setting.</string>
+    <string name="food_2_name">Tatarskaya Usadba</string>
+    <string name="food_2_desc">A popular restaurant in the Old Tatar Quarter on the shore of Lake Kaban, offering classic Tatar dishes in a historic part of the city.</string>
+    <string name="food_3_name">Milli</string>
+    <string name="food_3_desc">A central Kazan restaurant with traditional Tatar cuisine and views of some of the city’s best-known landmarks.</string>
+    <string name="food_4_name">Tubatay</string>
+    <string name="food_4_desc">A modern take on Tatar cuisine with halal dishes and several convenient locations in the city center.</string>
+
+    <string name="about_title">About App</string>
+    <string name="about_app_description">A guide to the most interesting places in Kazan.</string>
+    <string name="about_version">Version 1.0</string>
+    <string name="about_developer">Developer: Shvetsov Nikita</string>
+
+    <string name="settings_notifications">Enable Notifications</string>
+    <string name="settings_dark_theme">Dark Theme</string>
+    <string name="settings_language">App Language</string>
+    <string name="settings_save">Save Changes</string>
 </resources>

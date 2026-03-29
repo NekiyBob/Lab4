@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">Моя Казань</string>
+    <string name="nav_categories">Интересные места</string>
+    <string name="nav_settings">Настройки</string>
+    <string name="nav_about">О приложении</string>
+
+    <string name="cat_parks">Парки и сады</string>
+    <string name="cat_museums">Музеи и галереи</string>
+    <string name="cat_food">Где поесть</string>
+
+    <string name="park_1_name">Парк Черное озеро</string>
+    <string name="park_1_desc">Исторический парк в центре Казани, популярное место для прогулок и отдыха рядом с Кремлем.</string>
+    <string name="park_2_name">Парк Тысячелетия Казани</string>
+    <string name="park_2_desc">Современный городской парк, созданный к тысячелетию Казани, с фонтаном в виде казана и просторными аллеями.</string>
+    <string name="park_3_name">ЦПКиО имени Горького</string>
+    <string name="park_3_desc">Один из самых популярных парков города, отлично подходящий для прогулок, велопрогулок и отдыха на свежем воздухе.</string>
+    <string name="park_4_name">Парк Победы</string>
+    <string name="park_4_desc">Большой мемориальный парк с аллеями, военной техникой и просторными зонами для отдыха.</string>
+
+    <string name="mus_1_name">Казанский Кремль</string>
+    <string name="mus_1_desc">Главный исторический комплекс Казани и одна из самых известных достопримечательностей города.</string>
+    <string name="mus_2_name">Национальный музей Республики Татарстан</string>
+    <string name="mus_2_desc">Крупнейший музей республики, рассказывающий об истории, культуре и традициях Татарстана.</string>
+    <string name="mus_3_name">Государственный музей изобразительных искусств Республики Татарстан</string>
+    <string name="mus_3_desc">Один из главных художественных музеев Казани с богатой коллекцией русского, татарского и европейского искусства.</string>
+    <string name="mus_4_name">Центр «Эрмитаж-Казань»</string>
+    <string name="mus_4_desc">Крупный выставочный центр на территории Казанского Кремля с проектами из собрания Государственного Эрмитажа.</string>
+
+    <string name="food_1_name">Туган Авылым</string>
+    <string name="food_1_desc">Известный ресторанно-культурный комплекс в стиле татарской деревни с блюдами национальной кухни.</string>
+    <string name="food_2_name">Татарская усадьба</string>
+    <string name="food_2_desc">Популярный ресторан в Старо-Татарской слободе с традиционной татарской кухней и атмосферой старой Казани.</string>
+    <string name="food_3_name">Милли</string>
+    <string name="food_3_desc">Ресторан татарской кухни в центре города, где можно попробовать национальные блюда в современном исполнении.</string>
+    <string name="food_4_name">Тюбетей</string>
+    <string name="food_4_desc">Современное кафе быстрого питания с блюдами татарской кухни и удобным форматом для туристов.</string>
+
+    <string name="about_title">О приложении</string>
+    <string name="about_app_description">Путеводитель по самым интересным местам Казани.</string>
+    <string name="about_version">Версия 1.0</string>
+    <string name="about_developer">Разработчик: Швецов Никита</string>
+
+    <string name="settings_notifications">Включить уведомления</string>
+    <string name="settings_dark_theme">Темная тема</string>
+    <string name="settings_language">Язык приложения</string>
+    <string name="settings_save">Сохранить изменения</string>
+</resources>
